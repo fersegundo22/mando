@@ -1,0 +1,70 @@
+ui:
+  title: "Servicios"
+  subtitle: "Gestor amigable de systemd"
+  col_service: "Servicio"
+  col_desc: "Qué hace"
+  col_state: "Estado"
+  col_boot: "Arranca al inicio"
+  yes: "Sí"
+  no: "No"
+  no_services: "No se encontraron servicios (¿systemd está activo? ¿ejecutaste con sudo?)."
+  count: "{n} servicios — filtro: {filter}"
+  state_active: "● Activo"
+  state_inactive: "○ Detenido"
+  state_failed: "✗ Fallido"
+  state_other: "· {state}"
+  filter_todos: "todos"
+  filter_active: "activos"
+  filter_inactive: "detenidos"
+  filter_failed: "fallidos"
+  verb_start: "iniciar"
+  verb_stop: "detener"
+  verb_restart: "reiniciar"
+  verb_enable: "activar al inicio"
+  verb_disable: "desactivar del inicio"
+  action_ok: "Listo: se acaba de {verb} «{name}»."
+  action_err: "Error con «{name}»: {error}"
+  confirm_critical: "«{name}» es un servicio CRÍTICO. ¿Seguro que quieres {verb}? Podrías dejar el sistema inestable."
+  yes_btn: "Sí, continuar"
+  no_btn: "Cancelar"
+  logs_title: "Registros de {name}"
+  no_logs: "(sin registros disponibles)"
+  close_btn: "Cerrar"
+
+services:
+  NetworkManager.service:
+    desc: "Gestiona tus conexiones de red (WiFi y cable)."
+    critico: true
+  systemd-logind.service:
+    desc: "Maneja el inicio de sesión y el botón de apagado."
+    critico: true
+  dbus.service:
+    desc: "Comunicación entre programas del sistema. No lo toques."
+    critico: true
+  bluetooth.service:
+    desc: "Controla el Bluetooth."
+    critico: false
+  cups.service:
+    desc: "Sistema de impresión (impresoras)."
+    critico: false
+  cron.service:
+    desc: "Ejecuta tareas programadas automáticamente."
+    critico: false
+  ssh.service:
+    desc: "Permite conectarte a esta máquina de forma remota (SSH)."
+    critico: false
+  sshd.service:
+    desc: "Permite conectarte a esta máquina de forma remota (SSH)."
+    critico: false
+  docker.service:
+    desc: "Motor de contenedores Docker."
+    critico: false
+  systemd-resolved.service:
+    desc: "Resuelve nombres de dominio (DNS)."
+    critico: true
+  systemd-timesyncd.service:
+    desc: "Mantiene la hora del sistema sincronizada por internet."
+    critico: false
+  ufw.service:
+    desc: "Cortafuegos (firewall) que protege tu equipo."
+    critico: false

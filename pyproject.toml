@@ -1,0 +1,27 @@
+[project]
+name = "mando"
+version = "0.1.0"
+description = "Gestor amigable de servicios systemd en español (TUI)"
+readme = "README.md"
+requires-python = ">=3.9"
+license = { text = "MIT" }
+authors = [{ name = "fersegundo22" }]
+keywords = ["systemd", "tui", "linux", "services", "español"]
+dependencies = [
+    "textual>=0.60",
+    "pyyaml>=6.0",
+]
+
+[project.scripts]
+mando = "mando.main:main"
+
+[build-system]
+requires = ["setuptools>=61"]
+build-backend = "setuptools.build_meta"
+
+[tool.setuptools.packages.find]
+where = ["."]
+include = ["mando*"]
+
+[tool.setuptools.package-data]
+mando = ["data/*.yaml"]

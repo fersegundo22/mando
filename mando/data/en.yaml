@@ -1,0 +1,70 @@
+ui:
+  title: "Services"
+  subtitle: "Friendly systemd manager"
+  col_service: "Service"
+  col_desc: "What it does"
+  col_state: "State"
+  col_boot: "Starts at boot"
+  yes: "Yes"
+  no: "No"
+  no_services: "No services found (is systemd running? did you use sudo?)."
+  count: "{n} services — filter: {filter}"
+  state_active: "● Running"
+  state_inactive: "○ Stopped"
+  state_failed: "✗ Failed"
+  state_other: "· {state}"
+  filter_todos: "all"
+  filter_active: "running"
+  filter_inactive: "stopped"
+  filter_failed: "failed"
+  verb_start: "start"
+  verb_stop: "stop"
+  verb_restart: "restart"
+  verb_enable: "enable at boot"
+  verb_disable: "disable at boot"
+  action_ok: "Done: «{name}» was {verb}."
+  action_err: "Error with «{name}»: {error}"
+  confirm_critical: "«{name}» is a CRITICAL service. Are you sure you want to {verb}? It may break your system."
+  yes_btn: "Yes, continue"
+  no_btn: "Cancel"
+  logs_title: "Logs for {name}"
+  no_logs: "(no logs available)"
+  close_btn: "Close"
+
+services:
+  NetworkManager.service:
+    desc: "Manages your network connections (WiFi and Ethernet)."
+    critico: true
+  systemd-logind.service:
+    desc: "Handles user logins and the power button."
+    critico: true
+  dbus.service:
+    desc: "Inter-process communication. Do not touch."
+    critico: true
+  bluetooth.service:
+    desc: "Controls Bluetooth."
+    critico: false
+  cups.service:
+    desc: "Printing system (printers)."
+    critico: false
+  cron.service:
+    desc: "Runs scheduled tasks automatically."
+    critico: false
+  ssh.service:
+    desc: "Lets you connect to this machine remotely (SSH)."
+    critico: false
+  sshd.service:
+    desc: "Lets you connect to this machine remotely (SSH)."
+    critico: false
+  docker.service:
+    desc: "Docker container engine."
+    critico: false
+  systemd-resolved.service:
+    desc: "Resolves domain names (DNS)."
+    critico: true
+  systemd-timesyncd.service:
+    desc: "Keeps the system clock synced over the internet."
+    critico: false
+  ufw.service:
+    desc: "Firewall that protects your computer."
+    critico: false
